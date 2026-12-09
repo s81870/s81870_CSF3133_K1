@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoKampus Volunteer Day</title>
+  <!-- External stylesheet link -->
+  <link rel="stylesheet" href="Lab7_CSS.css">
+</head>
+<body>
+  <!--
+   (Line 10): .banner had "position: static;", which prevented ".banner-text" with "position: absolute;" Changed to "position: relative;".
+   (Line 37):  "let slideIndex = θ;"  Changed to "let slideIndex = 0;".
+   (Line 39): "getElementsByClassName("slides")". Changed to "slide"
+   (Line 44): Array indexing used "slides[slideIndex]" after "slideIndex++" without subtracting 1. Changed to "slides[slideIndex - 1]".
+   (Line 47): "let progress = 0" was missing a semicolon and "if (progress <= 100 {" was missing a closing parenthesis ")".
+   (Line 48): "getElementById("Join")" used capital "J" instead of lowercase "join".
+   (Line 52): "document.querySelector("collapsible");" was missing the leading dot "." for class selector and was not assigned to "const btn". Changed to "const btn = document.querySelector(".collapsible");".
+   (Line 54): "if (panel.style.display = "block")" used single "=" (assignment) instead of "===" (comparison), and outer braces/parentheses were mismatched around lines 52-66.
+  -->
+
+  <!-- Fixed vertical side navigation bar -->
+  <nav class="sidenav" aria-label="Page sections">
+    <a href="#top">Home</a>
+    <a href="#highlights">Highlights</a>
+    <a href="#volunteer">Volunteer</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+
+  <!-- Main page content shifted right so side navigation does not overlap -->
+  <div class="main-content" id="top">
+    <!-- Banner section with overlay title -->
+    <header class="banner">
+      <img src="image 2.webp" alt="Students cleaning the beach">
+      <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+    </header>
+
+    <!-- Automatic slideshow section -->
+    <section id="highlights" class="section-box">
+      <h2>Event Highlights</h2>
+      <div class="slide">
+        <img src="image 3.webp" alt="Beach clean-up">
+      </div>
+      <div class="slide">
+        <img src="image 4.webp" alt="Tree planting">
+      </div>
+      <div class="slide">
+        <img src="image 5.webp" alt="Recycling booth">
+      </div>
+    </section>
+
+    <!-- Volunteer progress bar and controls -->
+    <section id="volunteer" class="section-box">
+      <h2>Volunteer Registration Progress</h2>
+      <div class="progress-container">
+        <div class="progress-bar" id="bar">0%</div>
+      </div>
+      <p id="status-message" aria-live="polite"></p>
+      <div class="button-group">
+        <button type="button" id="join">Join as Volunteer</button>
+        <button type="button" id="reset-btn">Reset</button>
+      </div>
+    </section>
+
+    <!-- Collapsible FAQ section with three independent items -->
+    <section id="faq" class="section-box">
+      <h2>Frequently Asked Questions</h2>
+
+      <button type="button" class="collapsible">Who can join?</button>
+      <div class="content">
+        <p>All UMT students are welcome.</p>
+      </div>
+
+      <button type="button" class="collapsible">Do I need to bring my own equipment?</button>
+      <div class="content">
+        <p>No, gloves, trash bags, and planting tools will be provided at the registration counter.</p>
+      </div>
+
+      <button type="button" class="collapsible">Will e-certificates or merit points be given?</button>
+      <div class="content">
+        <p>Yes, a volunteers will receive student merit points and a digital certificate after the event.</p>
+      </div>
+    </section>
+  </div>
+  <script src="Lab7_ExerA_js.js"></script>
+</body>
+</html>

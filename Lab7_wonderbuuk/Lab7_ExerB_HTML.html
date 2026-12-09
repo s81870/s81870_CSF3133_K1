@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kampus Fit Club Membership</title>
+  <link rel="stylesheet" href="Lab7_ExerB_css.css">
+</head>
+<body>
+
+  <!--Side Navigation -->
+  <nav class="#sidenav" aria-label=>"Club Navigation>
+    <a href="#about">About</a>
+    <a href="#coach">Coach</a>
+    <a href="#join">Join</a>
+  </nav>
+
+  <div class="page-wrapper">
+
+    <!--Transparent Image Text -->
+    <header class="banner">
+      <img src="kampusfit.jpg" alt="Students exercising together outdoors">
+      <div class="banner-overlay">
+        <h1>KampusFit Club</h1>
+        <p>Train Smart. Stay Energised. Build Campus Wellness.</p>
+      </div>
+    </header>
+
+    <section id="about" class="content-section">
+      <h2>About KampusFit</h2>
+      <p>Kampus Fit is a student based fitnees and wellness club that bring together beginners and 
+         regulars around UMT to create structured cardio, strength circuits. </p>
+    </section>
+
+    <!-- Coach Profile Card -->
+    <div id="profile" class="box">
+      <h2>Profile Card</h2>
+      <div class="profile-card">
+        <img src="fit coach.webp" alt="Coach Akkun" class="Akkun">
+        <h3>Fakhrullah</h3>
+        <p>Professional Coach</p>
+        <p>Guide the beginner be more compatible in strengths</p>
+        <p>
+          <a href="#https://github.com/s81870">GitHub</a> |
+          <a href="#">LinkedIn</a> |
+          <a href="#">Instagram</a>
+        </p>
+      </div>
+    </div>
+
+    <!-- Progress Bar -->
+    <div id="progress" class="box">
+      <h2>Progress Bar</h2>
+      <p>Completion: 75%</p>
+      <div class="progress-bar">
+        <div class="progress-fill" style="width: 75%;">75%</div>
+      </div>
+    </div>
+
+    <!-- Sign-up form placed over a background image -->
+    <section id="join" class="content-section">
+      <h2>Join KampusFit</h2>
+      <div class="form-bg">
+        <form id="membership-form" class="signup-form">
+          <!-- Completion progress bar above form fields -->
+          <div class="progress-wrapper">
+            <div class="progress-label-row">
+              <span>Form Completion</span>
+              <span id="progress-text">0%</span>
+            </div>
+            <div class="progress-track">
+              <div id="form-progress-bar" class="progress-fill"></div>
+            </div>
+            <p id="ready-message" class="ready-message" aria-live="polite"></p>
+          </div>
+          <div class="form-group">
+            <label for="full-name">Full Name</label>
+            <input type="text" id="full-name" name="fullName" class="tracked-field" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" class="tracked-field" required>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" class="tracked-field" required>
+          </div>
+
+          <div class="form-group">
+            <label for="activity">Preferred Activity</label>
+            <select id="activity" name="activity" class="tracked-field" required>
+              <option value="">-- Select an activity --</option>
+              <option value="hiit">HIIT &amp; Circuit Training</option>
+              <option value="running">Campus Running Group</option>
+              <option value="strength">Strength &amp; Core</option>
+              <option value="mobility">Yoga &amp; Mobility</option>
+            </select>
+          </div>
+
+          <button type="submit" class="submit-btn">Submit Membership</button>
+          <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="Lab7_ExerB_js.js"></script>
+</body>
+</html>
