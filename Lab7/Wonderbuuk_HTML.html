@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beginner Version</title>
+  <link rel="stylesheet" href="Lab7_CSS.css">
+</head>
+<body>
+
+  <!--Side Navigation -->
+  <div class="sidenav">
+    <a href="#hero">Home</a>
+    <a href="#slideshow">Slideshow</a>
+    <a href="#profile">Profile</a>
+    <a href="#progress">Progress</a>
+    <a href="#faq">Collapsible</a>
+    <a href="#login">Form</a>
+  </div>
+
+  <div class="content">
+
+    <!--Transparent Image Text -->
+    <div id="hero" class="hero">
+      <div class="hero-text">
+        <h1>My Travel &amp; Coding Hub</h1>
+        <p>Simple HTML, CSS, and JavaScript Lab 7 Page</p>
+      </div>
+    </div>
+
+    <!-- Automatic Slideshow -->
+    <div id="slideshow" class="box">
+      <h2>Automatic Slideshow</h2>
+      <img id="slide-img" src="https://picsum.photos/id/1015/800/350" alt="Slideshow image">
+      <p id="slide-caption">Mountain River View</p>
+    </div>
+
+    <!-- Profile Card -->
+    <div id="profile" class="box">
+      <h2>Profile Card</h2>
+      <div class="profile-card">
+        <img src="https://picsum.photos/id/1005/200/200" alt="Profile photo">
+        <h3>Ahmad Syahidan</h3>
+        <p>Web Beginner</p>
+        <p>Learning HTML, CSS, and JavaScript step by step.</p>
+        <p>
+          <a href="#">GitHub</a> |
+          <a href="#">LinkedIn</a> |
+          <a href="#">Instagram</a>
+        </p>
+      </div>
+    </div>
+
+    <!-- Progress Bar -->
+    <div id="progress" class="box">
+      <h2>Progress Bar</h2>
+      <p>Completion: 75%</p>
+      <div class="progress-bar">
+        <div class="progress-fill" style="width: 75%;">75%</div>
+      </div>
+    </div>
+
+    <!-- Collapsible Section -->
+    <div id="faq" class="box">
+      <h2>Collapsible Section</h2>
+      <button type="button" onclick="toggleBox()" class="collapse-btn">Click to Show / Hide Info</button>
+      <div id="collapse-panel" class="collapse-panel">
+        <p>This section opens and closes when you click the button using JavaScript.</p>
+      </div>
+    </div>
+
+    <!-- Form on Image -->
+    <div id="login" class="form-bg">
+      <form class="login-form" onsubmit="return showLoginMessage(event)">
+        <h2>Login Form</h2>
+        <label for="user">Username</label>
+        <input type="text" id="user" required>
+
+        <label for="pass">Password</label>
+        <input type="password" id="pass" required>
+
+        <button type="submit">Log In</button>
+        <p id="login-msg"></p>
+      </form>
+    </div>
+
+  </div>
+
+  <script src="Lab7_wonderbuuk_JS.js"></script>
+</body>
+</html>
