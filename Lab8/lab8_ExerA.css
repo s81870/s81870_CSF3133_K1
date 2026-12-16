@@ -1,0 +1,70 @@
+:root {
+    --brand: #0E7490;
+    --brand-dark: #0C4A6E;
+    --brand-sand: #38BDF8;
+    --brand-accent: #E0F2FE;
+    --bs-primary: #0E7490;
+    --bs-primary-rgb: 14, 116, 144;
+    --bs-body-color: #212529;
+    --bs-body-font-family: "Permai Resort"-sans-serif;
+}
+
+body {
+    color: var(--bs-body-color);
+    font-family: var(--bs-body-font-family);
+}
+
+h1, h2, h3 .navbar-brand {
+    font-family: "Permai Resort", sans-serif;
+}
+
+.bg-brand {
+    background-color: var(--brand);
+}
+
+.logo-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    background-color: var(--brand);
+    border-radius: 50%;
+}
+
+.btn-accent {
+  background-color: var(--brand-accent);
+  border-color: var(--brand-accent);
+  color: #1E293B;
+  font-weight: 600;
+}
+
+.hero-box {
+  min-height: 420px;
+  background-size: cover;
+  background-position: center;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+}
+
+.slide-1 { background-image: linear-gradient(rgba(11, 60, 73, 0.75), rgba(14, 116, 144, 0.75)); }
+.slide-2 { background-image: linear-gradient(rgba(14, 116, 144, 0.8), rgba(11, 60, 73, 0.8)); }
+.slide-3 { background-image: linear-gradient(rgba(11, 60, 73, 0.85), rgba(14, 116, 144, 0.65)); }
+
+.about-art {
+  height: 220px;
+  background: linear-gradient(135deg, #D6EEF5, #0E7490);
+}
+
+.room-img {
+  height: 160px;
+  background-size: cover;
+}
+
+.room-1 { background-image: linear-gradient(135deg, #74B9C7, #0E7490); }
+.room-2 { background-image: linear-gradient(135deg, #F2B544, #0E7490); }
+.room-3 { background-image: linear-gradient(135deg, #A7CCD6, #0B3C49); }
+
+.heading-line {
+  color: var(--brand-dark);
+  border-bottom: 3px solid var(--brand-accent);
+  display: inline-block;
+  padding-bottom: 4px;
+}
