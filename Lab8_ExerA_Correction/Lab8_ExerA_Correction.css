@@ -1,0 +1,241 @@
+/* Custom Bootstrap 5 theme variables */
+:root {
+  --brand: #0e7490;
+  --brand-dark: #0b3c49;
+  --brand-sand: #fdf6e7;
+  --brand-accent: #f2b544;
+  --bs-primary: #0e7490;
+  --bs-primary-rgb: 14, 116, 144;
+  --bs-body-color: #22333b;
+  --bs-body-font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Headings and underline accent */
+.pp-heading {
+  font-family: "Playfair Display", Georgia, serif;
+  color: var(--brand-dark);
+}
+
+.pp-section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.45rem;
+}
+
+.pp-underline {
+  width: 58px;
+  height: 3px;
+  background-color: var(--brand-accent);
+}
+
+/* Navbar */
+.pp-navbar {
+  background-color: #0e7490;
+  min-height: 62px;
+}
+
+.pp-navbar .navbar-brand {
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 700;
+  font-size: 1.35rem;
+  color: #ffffff;
+}
+
+.pp-navbar .nav-link {
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 0.95rem;
+  padding-bottom: 0.35rem;
+}
+
+.pp-navbar .nav-link.active,
+.pp-navbar .nav-link:hover {
+  color: #ffffff;
+  border-bottom: 2px solid var(--brand-accent);
+}
+
+/* Branded accent button */
+.btn-pp-accent {
+  background-color: var(--brand-accent);
+  border-color: var(--brand-accent);
+  color: #1f2933;
+  font-weight: 600;
+  border-radius: 6px;
+}
+
+.btn-pp-accent:hover,
+.btn-pp-accent:focus {
+  background-color: #e2a432;
+  border-color: #e2a432;
+  color: #1f2933;
+}
+
+/* Hero carousel */
+.pp-slide {
+  height: 500px;
+  background-size: cover;
+  background-position: center;
+}
+.pp-room-img {
+  height: 195px;
+  width: 100%;
+  object-fit: cover;
+  padding: 12px 12px 0;
+  border-radius: 20px;
+}
+
+.pp-slide-1 {
+  background-image: linear-gradient(135deg, #0b5d73 0%, #0e7490 52%, #083947 100%);
+}
+
+.pp-slide-2 {
+  background-image: linear-gradient(135deg, #0e7490 0%, #1d8ba8 55%, #0b3c49 100%);
+}
+
+.pp-slide-3 {
+  background-image: linear-gradient(135deg, #083947 0%, #0e7490 60%, #155e75 100%);
+}
+
+.pp-hero-text {
+  color: #ffffff;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.35);
+}
+
+.pp-hero-sub {
+  color: rgba(255, 255, 255, 0.94);
+  font-size: 1.12rem;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* About section */
+.pp-about-copy {
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: #22333b;
+}
+
+.pp-about-art {
+  max-height: 290px;
+  object-fit: cover;
+}
+
+/* Sand section & room cards */
+.pp-sand-section {
+  background-color: var(--brand-sand);
+}
+
+.pp-room-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #ffffff;
+  box-shadow: 0 4px 14px rgba(11, 60, 73, 0.06);
+}
+
+.pp-room-featured {
+  border: 1.5px solid #0e7490;
+}
+
+.pp-card-media-wrap {
+  padding: 12px 12px 0;
+}
+
+.pp-room-media {
+  height: 185px;
+  border-radius: 8px;
+  background-size: cover;
+  background-position: center;
+}
+
+.pp-room-garden {
+  background-image: linear-gradient(120deg, #88c0d0 0%, #1c7c99 100%);
+}
+
+.pp-room-sea {
+  background-image: linear-gradient(110deg, #e5a93c 0%, #5c8d76 48%, #0e7490 100%);
+}
+
+.pp-room-chalet {
+  background-image: linear-gradient(120deg, #9ec5d1 0%, #2a5d73 100%);
+}
+
+.pp-room-desc {
+  font-size: 0.92rem;
+  color: #4b5563;
+  line-height: 1.5;
+}
+
+.pp-pill-grey {
+  background-color: #5c6670;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0.35rem 0.65rem;
+}
+
+.pp-pill-gold {
+  background-color: var(--brand-accent);
+  color: #1f2933;
+  font-weight: 600;
+  padding: 0.35rem 0.65rem;
+}
+
+.pp-card-footer {
+  background-color: #f8fafc;
+  border-top: 1px solid #e5e7eb;
+  padding: 0.75rem 1rem;
+}
+
+/* FAQ accordion */
+.pp-accordion .accordion-item {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px !important;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.pp-accordion .accordion-button {
+  background-color: #ffffff;
+  color: #22333b;
+  font-size: 0.95rem;
+  padding: 0.95rem 1.15rem;
+  box-shadow: none;
+}
+
+/* Form controls */
+.form-label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #22333b;
+}
+
+.form-control,
+.form-select,
+.input-group-text {
+  border-color: #d1d5db;
+}
+
+/* Footer */
+.pp-footer {
+  background-color: #093b49;
+  color: #e2e8f0;
+}
+
+.pp-footer-heading {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #ffffff;
+  margin-bottom: 0.45rem;
+}
+
+.pp-footer a {
+  color: #93c5fd;
+  text-decoration: underline;
+}
+
+.pp-footer a:hover {
+  color: #ffffff;
+}
